@@ -1,8 +1,8 @@
 # Wiki Navigation
 
-* 🏠 [Home][[home](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home)]
+* 🏠 [Home](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home)
 
-* 🧠 [Team Structure][[team](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure)]
+* 🧠 [Team Structure](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure)
 
 ***
 
