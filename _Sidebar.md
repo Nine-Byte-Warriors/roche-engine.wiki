@@ -18,7 +18,7 @@
 
 ***
 
-* [Contributions](contributions)
+* 💟 [Contributions](contributions)
 
 [home]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home
 [team]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure
