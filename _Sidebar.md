@@ -1,13 +1,13 @@
 # Wiki Navigation
 * [Home][home]
 * [Team Structure][team]
-* [User Manual][manual]
 ***
 * [Engine Architecture](engine)
-* [Audio Editor](audio)
-* [Entity Editor](entity)
-* [Projectile Editor](projectile)
-* [UI Editor](UI)
+  * [Audio Editor](audio)
+  * [Entity Editor](entity)
+  * [Projectile Editor](projectile)
+  * [UI Editor](UI)
+* [User Manual][manual]
 ***
 * [Contributions](contributions)
 
