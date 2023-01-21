@@ -8,13 +8,13 @@
 
 * 🚀 [Engine Architecture](engine)
 
-* 🔉 [Audio Editor](audio)
+  * 🔉 [Audio Editor](audio)
 
-* 🤖 [Entity Editor](entity)
+  * 🤖 [Entity Editor](entity)
 
-* 🔫 [Projectile Editor](projectile)
+  * 🔫 [Projectile Editor](projectile)
 
-* 💻 [UI Editor](ui)
+  * 💻 [UI Editor](ui)
 
 * 📝 [Code Review](review)
 
