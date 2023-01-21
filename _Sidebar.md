@@ -1,14 +1,23 @@
 # Wiki Navigation
+
 * [Home][home]
+
 * [Team Structure][team]
+
 ***
+
 * [Engine Architecture](engine)
 
 * [Audio Editor](audio)
+
 * [Entity Editor](entity)
+
 * [Projectile Editor](projectile)
+
 * [UI Editor](UI)
+
 ***
+
 * [Contributions](contributions)
 
 [home]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home
