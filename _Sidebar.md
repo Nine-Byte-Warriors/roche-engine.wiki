@@ -1,32 +1,23 @@
 # Wiki Navigation
 
-* 🏠 [Home][home]
+* 🏠 [Home][[home](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home)]
 
-* 🧠 [Team Structure][team]
+* 🧠 [Team Structure][[team](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure)]
 
 ***
 
-* 🚀 [Engine Architecture](engine)
+* 🚀 [Engine Architecture](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Engine-Architecture)
 
-  * 🔉 [Audio Editor](audio)
+  * 🔉 [Audio Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Audio-Editor)
 
-  * 🤖 [Entity Editor](entity)
+  * 🤖 [Entity Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Entity-Editor)
 
-  * 🔫 [Projectile Editor](projectile)
+  * 🔫 [Projectile Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Projectile-Editor)
 
-  * 💻 [UI Editor](ui)
+  * 💻 [UI Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor)
 
 * 📝 [Code Review](review)
 
 ***
 
-* 💟 [Contributions](contributions)
-
-[home]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home
-[team]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure
-[engine]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Engine-Architecture
-[audio]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Audio-Editor
-[entity]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Entity-Editor
-[projectile]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Projectile-Editor
-[ui]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor
-[contributions]: https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Contributions
+* 💟 [Contributions](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Contributions)
