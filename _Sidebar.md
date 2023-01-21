@@ -1,20 +1,20 @@
 # Wiki Navigation
 
-* [Home][home]
+* 🏠 [Home][home]
 
-* [Team Structure][team]
+* 🧠 [Team Structure][team]
 
 ***
 
-* [Engine Architecture](engine)
+* 🚀 [Engine Architecture](engine)
 
-* [Audio Editor](audio)
+* 🔉 [Audio Editor](audio)
 
-* [Entity Editor](entity)
+* 🤖 [Entity Editor](entity)
 
-* [Projectile Editor](projectile)
+* 🔫 [Projectile Editor](projectile)
 
-* [UI Editor](UI)
+* 💻 [UI Editor](UI)
 
 ***
 
