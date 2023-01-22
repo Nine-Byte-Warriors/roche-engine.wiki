@@ -1,4 +1,4 @@
-# Project Roles and Responsibilities
+## Project Roles and Responsibilities
 
 _Total Team Size [10]_
 
