@@ -20,3 +20,5 @@ Please note we have a code of conduct, please follow it in all your interactions
 Please refer to [this](https://docs.github.com/en/get-started/quickstart/contributing-to-projects) page on the process of forking the repository.
 
 Doing this will mean that can create your own branches, implement new features and then make pull requests from your forked repository to that of the original if you feel that it could be a beneficial addition.
+
+Please reach out to a member of Nine Byte Warriors if you have any further questions about contributing to the project.
