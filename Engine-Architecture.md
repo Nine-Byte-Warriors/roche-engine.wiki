@@ -1,4 +1,17 @@
+## Software Architecture & Patterns
+
+Midnight Harvest's engine implements a variety of standard programming patterns to best adhere to the SOLID design philosophy.
+
+Some of these patterns include the following.
+
+* State Machines _- (Level System)_
+* Fuzzy State Machines _- (AI System)_
+* Component System _- (Entity Components)_
+* Event System _- (For Decoupling Classes)_
+
 ### Class Diagram
+
+Below is a rough class diagram that illustrates on a high level how the classes are intertwined. Looking at this, the ```Level``` class is acting as a container for all of the editors, which each in turn binds all the relevant subsystems for modification.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/39779606/213940510-ad70495c-2aa2-4247-8fd1-75662533b2c3.png" width="100%" border="2"></img></p>
 
