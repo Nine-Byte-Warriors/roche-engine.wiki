@@ -1,4 +1,4 @@
-__Class Diagram__
+_Class Diagram_
 
 _Event System_
 
