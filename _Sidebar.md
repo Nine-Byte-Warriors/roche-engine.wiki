@@ -14,6 +14,8 @@
 
   * 🔫 [Projectile Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Projectile-Editor)
 
+  * 🧱 [Tile Map Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Tile-Map-Editor)
+
   * 💻 [UI Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor)
 
 ***
