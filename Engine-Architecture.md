@@ -1,8 +1,6 @@
 ## Software Architecture & Patterns
 
-Midnight Harvest's engine implements a variety of programming patterns to best adhere to the SOLID design philosophy.
-
-Some of these patterns include the following.
+Midnight Harvest's engine implements a variety of programming patterns to best adhere to the SOLID design philosophy.<br/>Some of these patterns include the following.
 
 * State Machines _- (Level System)_
 * Fuzzy State Machines _- (AI System)_
