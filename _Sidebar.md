@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-* 🏠 [Home](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Midnight-Harvest-Engine)
+* 🏠 [Home](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Home)
 
 * 🧠 [Team Structure](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Team-Structure)
 
