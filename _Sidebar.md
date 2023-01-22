@@ -16,8 +16,8 @@
 
   * 💻 [UI Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor)
 
-* 📝 [Code Review](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Code-Review)
-
 ***
+
+* 📝 [Code Review](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Code-Review)
 
 * 💟 [Contributions](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Contributions)
