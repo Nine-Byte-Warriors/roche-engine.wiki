@@ -16,7 +16,7 @@
 
     * 🔫 [Projectile Editor - Tutorial 1](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor---Multi-Directional-Pattern)
 
-    * 🔫 [Projectile Editor - Tutorial 2](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor---Multi-Directional-Pattern)
+    * 🔫 [Projectile Editor - Tutorial 2](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor-Multi-Layered-Pattern)
 
   * 🧱 [Tile Map Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Tile-Map-Editor)
 
