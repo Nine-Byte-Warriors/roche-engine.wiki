@@ -14,7 +14,7 @@
 
   * 🔫 [Projectile Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Projectile-Editor)
     <details>
-    <summary>Projectile Editor Tutorials</summary>
+    <summary>Tutorials</summary>
 
     * 🔫 [Projectile Editor - Tutorial 1](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor---Multi-Directional-Pattern)
 
