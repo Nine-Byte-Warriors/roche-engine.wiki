@@ -6,6 +6,8 @@ Once input has been processed, they should ideally be handled by the event syste
 
 ### Keyboard Input
 
+The function for updating keyboard inputs provides a set of ```while``` loops for handling single key presses, character inputs, and continuous key presses.
+
 ```cpp
 void Input::UpdateKeyboard( const float dt )
 {
@@ -30,7 +32,7 @@ void Input::UpdateKeyboard( const float dt )
 
 ### Mouse Input
 
-
+The function for updating mouse input can be used to check for mouse events, like clicking and releasing, and can handle single or continuous mouse clicks.
 
 ```cpp
 void Input::UpdateMouse( const float dt )
@@ -55,3 +57,9 @@ void Input::UpdateMouse( const float dt )
     }
 }
 ```
+
+### Additional Input
+
+All input in the system is first processed in the ```WindowContainer.cpp``` class, before it is offloaded to the input ```Input.cpp``` class. ImGui inputs are prioritized over Win32 inputs, such that ImGui windows will always cnosume mouse input while the editor is active.
+
+Raw mouse and keyboard are handled here, with events to fire them directly out to the rest of the code base. For more refined keyboard and mouse handling, this is where the ```Input``` class should be used instead.
