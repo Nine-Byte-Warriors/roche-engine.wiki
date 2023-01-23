@@ -8,8 +8,6 @@
 
 * 🚀 [Engine Architecture](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Engine-Architecture)
 
-* ⌨️ [Handling Input](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Handling-Input)
-
   * 🔉 [Audio Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Audio-Editor)
 
   * 🤖 [Entity Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Entity-Editor)
@@ -19,6 +17,8 @@
   * 🧱 [Tile Map Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Tile-Map-Editor)
 
   * 💻 [UI Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor)
+
+* ⌨️ [Handling Input](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Handling-Input)
 
 ***
 
