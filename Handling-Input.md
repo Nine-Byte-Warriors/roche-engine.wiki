@@ -60,6 +60,6 @@ void Input::UpdateMouse( const float dt )
 
 ### Additional Input
 
-All input in the system is first processed in the ```WindowContainer.cpp``` class, before it is offloaded to the input ```Input.cpp``` class. ImGui inputs are prioritized over Win32 inputs, such that ImGui windows will always cnosume mouse input while the editor is active.
+All input in the system is first processed in the ```WindowContainer.cpp``` class, before it is offloaded to the input ```Input.cpp``` class. ImGui inputs are prioritized over Win32 inputs, such that ImGui windows will always consume mouse input while the editor is active.
 
 Raw mouse and keyboard are handled here, with events to fire them directly out to the rest of the code base. For more refined keyboard and mouse handling, this is where the ```Input``` class should be used instead.
