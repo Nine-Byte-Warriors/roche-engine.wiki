@@ -13,10 +13,13 @@
   * 🤖 [Entity Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Entity-Editor)
 
   * 🔫 [Projectile Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Projectile-Editor)
+    <details>
+    <summary>Projectile Editor Tutorials</summary>
 
     * 🔫 [Projectile Editor - Tutorial 1](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor---Multi-Directional-Pattern)
 
     * 🔫 [Projectile Editor - Tutorial 2](https://github.com/Nine-Byte-Warriors/mh-engine/wiki/Projectile-Editor-Multi-Layered-Pattern)
+    </details>
 
   * 🧱 [Tile Map Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Tile-Map-Editor)
 
