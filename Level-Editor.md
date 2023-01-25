@@ -1,1 +1,4 @@
-_Placeholder_
+## How To Use
+
+
+### Changing Managers
