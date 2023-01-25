@@ -10,7 +10,7 @@
 
   * 🔉 [Audio Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Audio-Editor)
 
-  * 🌄 [Level Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Level-Editor)
+  * 🌅 [Level Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Level-Editor)
 
   * 🤖 [Entity Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Entity-Editor)
 
