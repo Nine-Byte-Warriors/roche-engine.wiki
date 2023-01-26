@@ -1,4 +1,4 @@
-## UI Editor Overview
+## Overview
 
 The UI editor can be used to add UI components to the game, by containing them within screens. A screen is a user-defined UI container that is stored in a JSON file with all of the relevant widget information. The aim of this editor is for the developer to define a variety of UI screens for the current level, such that they can quickly switch between them in the game.
 
