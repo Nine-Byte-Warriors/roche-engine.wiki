@@ -27,6 +27,8 @@
 
   * 💻 [UI Editor](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/UI-Editor)
 
+* 💣 [Handling Collisions](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Handling-Collisions)
+
 * ⌨️ [Handling Input](https://github.com/Nine-Byte-Warriors/five-nights-of-farming/wiki/Handling-Input)
 
 ***
