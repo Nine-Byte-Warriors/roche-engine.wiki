@@ -1,4 +1,4 @@
-## Level Editor Overview
+## Overview
 
 The purpose of the level editor is to allow for developers to update the JSON files which all of the core systems in the engine point to for the relevant information on the current level.
 
