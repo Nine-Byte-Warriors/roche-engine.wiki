@@ -67,3 +67,7 @@ void Entity::UpdatePlayer( const float dt )
 ```
 
 If you have any questions regarding the use of these systems, please reach out to a member of Nine Byte Warriors for advice.
+
+---
+
+_Page Author: Kyle Robinson_
