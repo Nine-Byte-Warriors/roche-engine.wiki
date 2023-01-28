@@ -20,3 +20,7 @@ In this tutorial, we'll create a pattern that emits multiple groups of projectil
 6) Done! 
 Click "Test Fire" to see your creation.
 Don't forget to save. 👍😁
+
+---
+
+_Page Author: Maurice Thompson-Hamilton_
