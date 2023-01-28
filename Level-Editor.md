@@ -1,6 +1,6 @@
 ## Overview
 
-The purpose of the level editor is to allow for developers to update the JSON files which all of the core systems in the engine point to for the relevant information on the current level.
+The purpose of the level editor is to allow developers to update the JSON files which all of the core systems in the engine point to for the relevant information on the current level.
 
 It also allows developers to add, and remove levels while letting them switch to different ones on the fly. The saving functionality only updates the changes to the JSON manager files that each system points to for information.
 
