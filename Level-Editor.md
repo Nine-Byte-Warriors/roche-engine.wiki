@@ -17,6 +17,8 @@ It also allows developers to add, and remove levels while letting them switch to
 
 * The option to rename levels has been added. The updated name is then reflected in the JSON file, when clicking the ```Save Levels?``` button.
 
+![image](https://user-images.githubusercontent.com/39779606/215239396-603d18cb-cc7b-4740-aef9-099fd4b4f905.png)
+
 ---
 
 _Page Author: Kyle Robinson_
