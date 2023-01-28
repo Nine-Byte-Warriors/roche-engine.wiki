@@ -41,6 +41,10 @@ else
 ## New Features
 
 * Z indexing was added, to allow developers to change widget draw order on a given UI screen.
-* The option to hide widgets was added, and can be saved by to the JSON files.
+* The option to hide widgets was added and can be saved to the JSON files.
 
 ![image](https://user-images.githubusercontent.com/39779606/214904069-966d621a-0e9b-47e9-81b3-ae0be297a5b8.png)
+
+---
+
+_Page Author: Kyle Robinson_
