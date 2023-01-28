@@ -27,3 +27,7 @@ Click "Test Fire" to see your created pattern.
 Click "Save Pattern" to save a json with the settings.
 
 ![image](https://user-images.githubusercontent.com/19497851/214040700-629e5958-a114-45fd-8a0a-8d8321e49296.png)
+
+---
+
+_Page Author: Maurice Thompson-Hamilton_
