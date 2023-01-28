@@ -82,3 +82,7 @@ NOTE: To remove a projectile, open the json in a text editor and make changes as
 Test Fire:
 Will run a simulation of all loaded patterns.
 Will interrupt and restart a simulation if one is currently running.
+
+---
+
+_Page Author: Maurice Thompson-Hamilton_
