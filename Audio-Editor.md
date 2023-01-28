@@ -16,3 +16,7 @@ The current expected workflow is as follows:
     * **Stop** - stop the music completely, playing it will start from the very beginning
   * **Add SFX/Music** - opens a window, in which you can choose the file to load
   * **Save Sound Bank** - saves the changes on the chosen sound bank
+
+---
+
+_Page Author: Juliusz Kaczmarek_
