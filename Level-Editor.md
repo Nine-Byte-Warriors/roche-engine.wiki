@@ -13,6 +13,10 @@ It also allows developers to add, and remove levels while letting them switch to
 3. Click ```Save Levels?``` to update the changes to the ```Level List``` and the system managers.
 4. To switch a manager for a particular system, click the relevant ```Switch``` button and select a valid file for reading from the file explorer.
 
+## New Features
+
+* The option to rename levels has been added. The updated name is then reflected in the JSON file, when clicking the ```Save Levels?``` button.
+
 ---
 
 _Page Author: Kyle Robinson_
