@@ -32,3 +32,7 @@ Please refer to the following guidelines when reviewing your code before creatin
 - [ ] Which parts were confusing to you and why?
 - [ ] Would more comments make the code more understandable?
 - [ ] Could some comments be removed by making the code itself more readable?
+
+---
+
+_Page Author: Kyle Robinson_
