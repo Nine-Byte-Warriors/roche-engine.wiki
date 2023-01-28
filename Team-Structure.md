@@ -41,3 +41,7 @@ _Total Team Size [10]_
 - [ ] Determine game features
 - [ ] Develop game mechanics
 - [ ] Asset and sprite creation
+
+---
+
+_Page Author: Kyle Robinson_
