@@ -9,6 +9,7 @@ If on a collider trigger is toggled on the handler will allow game-objects to pa
 ## Responding to Collisions
 Collision Events are an interface for responding to collisions of a particular collider. This is seperate from the preexisting event system in the game engine. There are two events that every collider has _OnEnter_ and _OnLeave_, as their names state they are triggered when a collider enters/collides with the target collider or stops colliding with the target collider. 
 ### How to use
+    //std::function<void(Collider&)> f = std::bind(&Player::foo, this, std::placeholders::_1);
 
 Collision Handler Update
 ## Filtering Collisions
