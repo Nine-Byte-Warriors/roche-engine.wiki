@@ -12,9 +12,29 @@ If toggled on the handler will allow game-objects to pass through or stay inside
 
 ## Responding to Collisions
 Collision Events are an interface for responding to collisions of a particular collider. This is separate from the pre-existing event system in the game engine. There are two events that every collider has _OnEnter_ and _OnLeave_, as their names state they are triggered when a collider enters/collides with the target collider or stops colliding with the target collider. 
-### How to use
-    //std::function<void(Collider&)> f = std::bind(&Player::foo, this, std::placeholders::_1);
+### Example of Use
+```
+void A::foo(Collider&)
+{
+	std::cout << "Hello" << std::endl;
+}
 
+void loo(Collider&)
+{
+	std::cout << "World" << std::endl;
+
+}
+
+void A::boo()
+{
+	CollisionHandler collisionhandler;
+	BoxCollider box;
+	collisionhandler.AddCollider(std::make_shared<BoxCollider>(box));
+	std::function<void(Collider&)> f = std::bind(&A::foo, this, std::placeholders::_1);
+	box.AddOnEnterCallback(f);
+	box.AddOnEnterCallback(loo);
+}
+```
 ## Layers
 Layers effect the what colliders a collider can interact with. Currently there are 4 layers that you can set a collider to:
 * Decoration
