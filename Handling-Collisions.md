@@ -24,6 +24,7 @@ Lastly blacklisting allows you to specifically ignore collisions against specifi
 
 It should be noted that each filter method has priority, Collision Matrix has the most Priority, whiles the collider blacklists have the lowest. This means that if you set your collision mask to interact with objects on the projectile layer, but the collision matrix is set to 
 
+**Currently filters can only be set through code and not the editor**
 
 
 _Page Author: Alvin Aggrey_
