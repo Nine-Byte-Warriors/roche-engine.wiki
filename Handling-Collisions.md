@@ -1,5 +1,6 @@
 ## Overview
 Detects and responds to collisions between game-objects. The collision handler can handle to shapes of colliders, a circle and a box (the box is Axis Aligned). 
+
 ![image](https://user-images.githubusercontent.com/40688105/215391432-de3d6a88-bf57-48ab-a67b-87fdd9ff2248.png)
 
 In order for the collision handler to monitor collisions between a collider, it must be added to the collision handler by using _AddCollider_.
