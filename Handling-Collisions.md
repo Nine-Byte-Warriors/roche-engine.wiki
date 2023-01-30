@@ -11,9 +11,9 @@ In order for the collision handler to monitor collisions between a collider, it 
 If toggled on the handler will allow game-objects to pass through or stay inside Colliders. However the collision handler will still recognise any intersections with other colliders as collisions.
 
 ## Responding to Collisions
-Collision Events are an interface for responding to collisions of a particular collider. This is separate from the pre-existing event system in the game engine. There are two events that every collider has _OnEnter_ and _OnLeave_, as their names state they are triggered when a collider enters/collides with the target collider or stops colliding with the target collider. 
+Collision Events are an interface for responding to collisions of a particular collider. This is separate from the pre-existing event system in the game engine. There are two events that every collider has _OnEnter_ and _OnLeave_, as their names state they are triggered every time a collider enters/collides with the target collider or stops colliding with the target collider. 
 ### Example of Use
-```
+```cpp
 void A::foo(Collider&)
 {
 	std::cout << "Hello" << std::endl;
