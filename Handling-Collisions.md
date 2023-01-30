@@ -5,6 +5,8 @@ Detects and responds to collisions between game-objects. The collision handler c
 
 In order for the collision handler to monitor collisions between a collider, it must be added to the collision handler by using _AddCollider_.
 
+***
+
 ## Triggers
 If on a collider trigger is toggled on the handler will allow game-objects to pass through or stay inside Colliders. However the collision handler will still recognise any intersections with other colliders as collisions.
 
@@ -34,14 +36,15 @@ All colliders have their own collision mask. This is specifies layers that a col
 For instance player mask could be set to not interact with projectiles for a few seconds, as a way of providing Invincibility frames after taking a hit.
 
 ### Blacklisting
-Lastly blacklisting allows you to specifically ignore collisions against specific objects and not layers. 
+Lastly blacklisting allows you to specifically ignore collisions against specific objects and not layers.
+
 ### Priority
+_(Most to Least)_
 1. Collision Matrix
 2. CollisionMask
 3. Blacklist
 
-
-It should be noted that each filter method has priority, Collision Matrix has the most Priority, whiles the collider blacklists have the lowest. This means that if you set your collision mask to interact with objects on the projectile layer, but the collision matrix is set to 
+This means that if you set your collision mask to interact with objects on the projectile layer, but the collision matrix is set to 
 
 **Currently filters can only be set through code and not the editor**
 
