@@ -24,10 +24,14 @@ Layers effect the what colliders a collider can interact with. Currently there a
 The are three ways that end-users can specify that that dont want to check collisions against specific objects.
 
 ### CollisionMatrix
-The most broad way to do this is to set the collision matrix on the collision handler. Each collider exist on a specified layer in the game engine (Decoration, Player, Enemy, Projectile). Defining the Collision matrix specifies what layers can interact so collisions on these layers wont be detected.
+The most broad way to do this is to set the collision matrix on the collision handler. Each collider exist on a specified layer in the game engine (Decoration, Player, Enemy, Projectile). Defining the Collision matrix specifies what layers can interact so collisions on these layers wont be detected. 
+
+For Instance Enemy layer to Enemy layer interactions maybe set to false to prevent enemies getting stuck to each other.
 
 ### Collision Mask
-All colliders have their own collision mask. This is specifies what layers a collider objects a game object can specifically collide with.
+All colliders have their own collision mask. This is specifies layers that a collider is allowed to interact with.
+
+For instance player mask could be set to not interact with projectiles for a few seconds, as a way of providing Invincibility frames after taking a hit.
 
 ### Blacklisting
 Lastly blacklisting allows you to specifically ignore collisions against specific objects and not layers. 
