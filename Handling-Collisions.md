@@ -68,5 +68,6 @@ This means that if you set your collision mask to interact with objects on the p
 
 **Currently filters can only be set through code and not the editor**
 
+---
 
 _Page Author: Alvin Aggrey_
