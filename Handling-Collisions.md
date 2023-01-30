@@ -11,7 +11,6 @@ Collision Events are an interface for responding to collisions of a particular c
 ### How to use
     //std::function<void(Collider&)> f = std::bind(&Player::foo, this, std::placeholders::_1);
 
-Collision Handler Update
 ## Filtering Collisions
 The are three ways that end-users can specify that that dont want to check collisions against specific objects.
 CollisionMatrix
