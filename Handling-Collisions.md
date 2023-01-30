@@ -35,6 +35,11 @@ For instance player mask could be set to not interact with projectiles for a few
 
 ### Blacklisting
 Lastly blacklisting allows you to specifically ignore collisions against specific objects and not layers. 
+### Priority
+1. Collision Matrix
+2. CollisionMask
+3. Blacklist
+
 
 It should be noted that each filter method has priority, Collision Matrix has the most Priority, whiles the collider blacklists have the lowest. This means that if you set your collision mask to interact with objects on the projectile layer, but the collision matrix is set to 
 
