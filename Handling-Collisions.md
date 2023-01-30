@@ -12,9 +12,17 @@ Collision Events are an interface for responding to collisions of a particular c
 
 Collision Handler Update
 ## Filtering Collisions
-Blacklisting
-CollisionMask
+The are three ways that end-users can specify that that dont want to check collisions against specific objects.
 CollisionMatrix
+The most broad way to do this is to set the collision matrix on the collision handler. Each collider exist on a specified layer in the game engine (Decoration, Player, Enemy, Projectile). Defining the Collision matrix specifies what layers can interact so collisions on these layers wont be detected.
+
+Collision Mask
+All colliders have their own collision mask. This is specifies what layers a collider objects a game object can specifically collide with.
+
+Blacklisting
+Lastly blacklisting allows you to specifically ignore collisions against specific objects and not layers. 
+
+It should be noted that each filter method has priority, Collision Matrix has the most Priority, whiles the collider blacklists have the lowest. This means that if you set your collision mask to interact with objects on the projectile layer, but the collision matrix is set to 
 
 
 
