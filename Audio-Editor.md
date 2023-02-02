@@ -1,7 +1,7 @@
 # Overview
 The Audio Editor is a tool that allows to create, change sound bank lists, which contains a sound banks, which has sound files attached to each one of them. Sound banks are essentially a container for information on different audio files. 
 * Sound bank lists are meant to be attached into specific levels, on load of the level, all of the sound banks will be pre-loaded. Sound bank lists are containing file path and a name of the sound banks, which is saved in separate *.json file.
-* The sound banks are meant to be attached into different entities or to be used by different components in the game, such as UI. It contains all the information about audio files. Each sound bank is saved in its own *.json file.
+* The sound banks are meant to be attached into different entities through the entity editor or to be used by different components in the game, such as UI. It contains all the information about audio files. Each sound bank is saved in its own *.json file.
 * The audio files in the sound bank has multiple parameters that define how loud, how pitched sounds will be and most importantly - add a label name, which is a tag name which is being used to call the sound to be played through the audio engine. These are stored in sound bank files.
 
 ## Options breakdown
