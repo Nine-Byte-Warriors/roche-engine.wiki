@@ -30,7 +30,7 @@ void A::boo()
 	CollisionHandler collisionhandler;
 	BoxCollider box;
 	collisionhandler.AddCollider(std::make_shared<BoxCollider>(box));
-	std::function<void(Collider&)> f = std::bind(&A::foo, this, std::placeholders::_1);
+	std::function<void(Collider&)> f = std::bind(&A::foo, *this, std::placeholders::_1);
 	box.AddOnEnterCallback(f);
 	box.AddOnEnterCallback(loo);
 }
