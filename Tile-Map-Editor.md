@@ -4,15 +4,17 @@
 
 Load in or save a tile map from json.
 
-When saving to a new file, you have to select a pre-existing file with file explorer, it will have as a new file though.
+When saving to a new file, you have to select a pre-existing file within file explorer, it will save as a new file though.
 
-Selecting the draw buttons will cause the tile map to render to the screen.
+Selecting the "Draw Continuously" buttons will cause the tile map to be drawable on the screen.
 
 New tiles have to be added via Json.
 
-Select the tiles you want and draw away.
+There are two tilemap layers, the foreground and background, selecting foreground will draw both layers.
 
-![image](https://user-images.githubusercontent.com/57526297/214020889-e58ca381-b8c9-4a17-8c4e-6b4384e4f354.png)
+Select the tiles you want then draw away on the screen.
+
+![image](https://user-images.githubusercontent.com/57526297/217766292-01d6c59f-db8f-457f-9353-b635e4ac74ba.png)
 
 ---
 
