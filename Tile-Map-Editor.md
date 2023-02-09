@@ -14,7 +14,7 @@ There are two tilemap layers, the foreground and background, selecting foregroun
 
 Select the tiles you want then draw away on the screen.
 
-![image](https://user-images.githubusercontent.com/57526297/217766292-01d6c59f-db8f-457f-9353-b635e4ac74ba.png)
+![2023-02-09 09-07-56](https://user-images.githubusercontent.com/57526297/217767526-cb74c210-7d71-4d06-8d35-cab7ae055e36.gif)
 
 ---
 
