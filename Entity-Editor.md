@@ -2,12 +2,13 @@
 
 ***
 
-The entity editor is for adding in new players, enemies or projectiles.
-The entities are stored in Json.
-Selecting which entity you wish to edit, will populate the drop downs. Not all drop downs are available for all entities, a player will not have any AI.
-![image](https://user-images.githubusercontent.com/57526297/214002595-93c53b5d-c64a-429e-9265-5da9e9113d20.png)
+The entity editor is for adding in new players, enemies, projectiles or items.
+The entities' infomation are stored in Json.
+Selecting which entity you wish to edit, will populate the drop downs. All the components are available for all entities.
 
-By default the position on the screen for the entities is locked, turning this off will allow the AI to take hold. Re-locking the position will also reset the entity's position.
+![image](https://user-images.githubusercontent.com/57526297/217768365-cf017980-4e89-4db6-9080-1d0c1ddc244b.png)
+
+By default the position on the screen for the entities is locked, turning this off will allow the entities to move. Re-locking the position will also reset the entity's position.
 
 ![image](https://user-images.githubusercontent.com/57526297/214003054-737aa184-dac1-4a90-a6be-ef056f1f7845.png)
 
